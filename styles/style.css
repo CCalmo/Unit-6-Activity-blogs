@@ -80,7 +80,7 @@ hr{
 }
 
 .thumbnailImage{
-    width: 13vw;
+    width: 150px;
     border-radius: 10%;
 }
 
@@ -91,11 +91,10 @@ hr{
     align-items: center;
     border-radius:0.5cm;
 
-    padding-left: 10%;
-    padding-top: 3%;
-    padding-bottom: 3%;
+    padding: 2% 0% 2% 5%;
+    margin: 5% 15% 5% 15%;
+    box-shadow: 10px 10px 0px #694873;
 
-    margin: 5%;
     gap: 15px;
 }
 
@@ -170,4 +169,24 @@ hr{
 .githubIcon{
     width: 50px;
     border-radius: 15%;
+}
+
+@media (max-width: 800px) {
+    .thumbnailImage{
+        width: 150px;
+        border-radius: 10%;
+    }
+
+    .blogThumbnail{
+        background-color:#8B728E;
+
+        display: flex;
+        align-items: center;
+        border-radius:0.5cm;
+
+        padding: 1% 0% 1% 5%;
+
+        margin: 5%;
+        gap: 15px;
+    }
 }
