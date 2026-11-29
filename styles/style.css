@@ -89,6 +89,7 @@ hr{
 
     display: flex;
     align-items: center;
+    border-radius:0.5cm;
 
     padding-left: 10%;
     padding-top: 3%;
