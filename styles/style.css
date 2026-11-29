@@ -1,0 +1,163 @@
+@font-face{
+    src: url(fonts/IBMPlexSerif-Regular.ttf);
+    font-family: Plex-Serif;
+    font-weight: 300;
+}
+
+@font-face{
+    src: url(fonts/IBMPlexSerif-Medium.ttf);
+    font-family: Plex-Serif;
+    font-weight: 400;
+}
+
+@font-face{
+    src: url(fonts/IBMPlexSerif-SemiBold.ttf);
+    font-family: Plex-Serif;
+    font-weight: 500;
+}
+
+@font-face{
+    src: url(fonts/IBMPlexSerif-Bold.ttf);
+    font-family: Plex-Serif;
+    font-weight: 600;
+}
+
+body{
+    margin:0px;
+    background-color: #ccebe4;
+}
+
+header{
+    background-color: #538083;
+    border-bottom: 8px solid #45979d;
+}
+
+footer{
+     border-top: 3px solid #5b7907;
+}
+
+p{
+    color:#4f5052;
+
+    font-family: Plex-Serif, helvetica;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+.title{
+    color:#4f5052;
+
+    font-family: Plex-Serif, helvetica;
+    font-weight: 500;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.subtitle{
+    color:#525252;
+
+    font-family: Plex-Serif, helvetica;
+    font-weight: 300;
+    font-size: 1.5em;
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.image{
+    width: 35vw;
+    border-radius: 3%;
+
+    display: block;
+    margin: auto;
+    margin-bottom: 45px;
+}
+
+.thumbnailImage{
+    width: 13vw;
+}
+
+.blogThumbnail{
+    background-color:#8B728E;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 10%;
+    padding-top: 3%;
+    padding-bottom: 3%;
+    gap: 15px;
+}
+
+.subheader{
+    color: #695f50;
+
+    font-family: Plex-Serif, helvetica;
+    font-weight: 400;
+    font-size: 1.3em;
+}
+
+.article{
+    padding: 20vw;
+    padding-top: 50px;
+    padding-bottom: 75px;
+}
+
+.articlesection{
+    border: #c2cab7 solid 1px;
+    border-radius: 3%;
+}
+
+.body{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.highlight{
+    font-weight: bold;
+    color:#2A7F62
+}
+
+.hyperlink{
+    color:#694873;
+}
+
+.assignmentInfo{
+    color: #695f50;
+
+    font-family: Plex-Serif, helvetica;
+    font-weight: 400;
+
+    text-align: center;
+}
+
+.keywordList{
+    color: #695f50;
+
+    font-family: Plex-Serif, helvetica;
+    font-weight: 300;
+
+    margin-left: 38%;
+}
+
+.githubFooter{
+    color:#a901f1;
+    display: flex;
+    align-items: center;
+
+    margin-left: 80%;
+    margin-bottom: 25px;
+
+    gap: 5px;
+}
+
+.githubLink{
+    font-family: Plex-Serif, Helvetica;
+    font-weight: 600;
+    text-align: right;
+}
+
+.githubIcon{
+    width: 50px;
+    border-radius: 15%;
+}
