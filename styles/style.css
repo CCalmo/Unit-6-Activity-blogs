@@ -197,11 +197,12 @@ hr{
     .thumbnailImage{
         width: 125px;
         border-radius: 10%;
+        border: 5px;
     }
 
     .blogThumbnail{
         padding: 2% 2% 2% 5%;
-        margin: 8% 3% 8% 3%;
+        margin: 8% 2% 8% 2%;
         gap: 15px;
         
     }
@@ -227,8 +228,6 @@ hr{
     .blog .subtitle{
         padding-left: 10%;
         padding-right: 10%;
-
-        font-size: 2em;
     }
 
     .image{
