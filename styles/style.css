@@ -36,14 +36,6 @@ footer{
      border-top: 3px solid #5b7907;
 }
 
-p{
-    color:#4f5052;
-
-    font-family: Plex-Serif, helvetica;
-    font-weight: 300;
-    font-size: 18px;
-}
-
 hr{
     margin-left: 20%;
     margin-right: 20%;
@@ -63,11 +55,19 @@ hr{
     color:#525252;
 
     font-family: Plex-Serif, helvetica;
-    font-weight: 300;
+    font-weight: 400;
     font-size: 1.5em;
 
     margin-top: 10px;
     margin-bottom: 10px;
+}
+
+.text{
+    color:#4f5052;
+
+    font-family: Plex-Serif, helvetica;
+    font-weight: 300;
+    font-size: 18px;
 }
 
 .image{
@@ -84,13 +84,14 @@ hr{
     border-radius: 10%;
 }
 
-.blogThumbnail{
+.thumbnailBox{
     background-color:#8B728E;
-
     display: flex;
     align-items: center;
-    border-radius:0.5cm;
+    text-decoration: none;
+    border: 10px solid #5b5dab;
 
+    border-radius:0.5cm;
     padding: 2% 0% 2% 5%;
     margin: 5% 15% 5% 15%;
     box-shadow: 10px 10px 0px #694873;
@@ -173,7 +174,7 @@ hr{
 
 @media (max-width: 800px) {
     .thumbnailImage{
-        width: 150px;
+        width: 125px;
         border-radius: 10%;
     }
 
@@ -184,9 +185,9 @@ hr{
         align-items: center;
         border-radius:0.5cm;
 
-        padding: 1% 0% 1% 5%;
+        padding: 2% 0% 2% 5%;
 
-        margin: 5%;
+        margin: 8%;
         gap: 15px;
     }
 }
