@@ -225,4 +225,21 @@ hr{
         margin-top: 10px;
         margin-bottom: 10px;
     }
+
+    hr{
+        margin-left: 15%;
+        margin-right: 15%;
+    }
+
+    .blog .title{
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .blog .subtitle{
+        padding-left: 10%;
+        padding-right: 10%;
+
+        font-size: 2em;
+    }
 }
