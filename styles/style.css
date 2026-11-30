@@ -85,7 +85,7 @@ hr{
 }
 
 .text{
-    color:#4f5052;
+    color:#282829;
 
     font-family: Plex-Serif, helvetica;
     font-weight: 300;
@@ -133,14 +133,9 @@ hr{
     padding-bottom: 75px;
 }
 
-.articlesection{
-    border: #c2cab7 solid 1px;
-    border-radius: 3%;
-}
-
 .body{
-    margin-left: 5%;
-    margin-right: 5%;
+    margin-left: 20%;
+    margin-right: 20%;
 }
 
 .highlight{
@@ -150,24 +145,6 @@ hr{
 
 .hyperlink{
     color:#694873;
-}
-
-.assignmentInfo{
-    color: #695f50;
-
-    font-family: Plex-Serif, helvetica;
-    font-weight: 400;
-
-    text-align: center;
-}
-
-.keywordList{
-    color: #695f50;
-
-    font-family: Plex-Serif, helvetica;
-    font-weight: 300;
-
-    margin-left: 38%;
 }
 
 .githubFooter{
@@ -192,16 +169,16 @@ hr{
     border-radius: 15%;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 768px) {
     .thumbnailImage{
         width: 100px;
         border-radius: 10%;
     }
 
     .thumbnailBox{
-        padding: 2% 2% 2% 5%;
-        margin: 5% 2% 5% 2%;
-        
+        padding: 2% 5% 2% 5%;
+        margin: 5%;
+        border-width: 6px;
     }
 
     .subtitle{
