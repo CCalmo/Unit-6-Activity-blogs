@@ -201,8 +201,7 @@ hr{
 
     .thumbnailBox{
         padding: 2% 2% 2% 5%;
-        margin: 8% 2% 8% 2%;
-        gap: 15px;
+        margin: 5% 2% 5% 2%;
         
     }
 
@@ -228,7 +227,7 @@ hr{
         padding-left: 10%;
         padding-right: 10%;
 
-        font-size: 1em;
+        font-size: 1.2em;
     }
 
     .image{
