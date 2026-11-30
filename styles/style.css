@@ -200,27 +200,15 @@ hr{
     }
 
     .blogThumbnail{
-        background-color:#8B728E;
-
-        display: flex;
-        align-items: center;
-        text-decoration: none;
-        border: 10px solid #5b5dab;
-        border-radius:0.5cm;
-
         padding: 2% 2% 2% 5%;
-        box-shadow: 10px 10px 0px #694873;
-        margin: 8%;
+        margin: 8% 3% 8% 3%;
         gap: 15px;
         
     }
 
     .subtitle{
-        color:#525252;
-
-        font-family: Plex-Serif, helvetica;
         font-weight: 400;
-        font-size: 0.8em;
+        font-size: 0.9em;
 
         margin-top: 10px;
         margin-bottom: 10px;
@@ -241,5 +229,9 @@ hr{
         padding-right: 10%;
 
         font-size: 2em;
+    }
+
+    .image{
+        width: 65vw;
     }
 }
