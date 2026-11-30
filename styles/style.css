@@ -194,9 +194,8 @@ hr{
 
 @media (max-width: 800px) {
     .thumbnailImage{
-        width: 125px;
+        width: 100px;
         border-radius: 10%;
-        border: 5px;
     }
 
     .thumbnailBox{
@@ -227,7 +226,7 @@ hr{
         padding-left: 10%;
         padding-right: 10%;
 
-        font-size: 1.2em;
+        font-size: 1.3em;
     }
 
     .image{
