@@ -186,10 +186,20 @@ hr{
         border: 10px solid #5b5dab;
         border-radius:0.5cm;
 
-        padding: 2% 0% 2% 5%;
+        padding: 2% 2% 2% 5%;
         box-shadow: 10px 10px 0px #694873;
         margin: 8%;
         gap: 15px;
         
+    }
+
+    .subtitle{
+        color:#525252;
+
+        font-family: Plex-Serif, helvetica;
+        font-weight: 300;
+
+        margin-top: 10px;
+        margin-bottom: 10px;
     }
 }
