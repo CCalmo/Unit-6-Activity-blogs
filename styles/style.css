@@ -189,4 +189,11 @@ hr{
         margin-right: 10%;
     }
     
+    .homepage .subtitle{
+        font-size: 1em;
+    }
+
+    .homepage .text{
+        font-size: 0.6em;
+    }
 }
