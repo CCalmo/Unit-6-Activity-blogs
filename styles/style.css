@@ -23,7 +23,6 @@
 }
 
 body{
-    margin:0px;
     background-color: #ccebe4;
 }
 
@@ -121,7 +120,7 @@ hr{
 }
 
 .subheader{
-    color: #695f50;
+    color: #7f259b;
 
     font-family: Plex-Serif, helvetica;
     font-weight: 400;
@@ -209,4 +208,10 @@ hr{
     .image{
         width: 65vw;
     }
+
+    .body{
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+    
 }
