@@ -89,12 +89,11 @@ hr{
     display: flex;
     align-items: center;
     text-decoration: none;
-    border: 10px solid #5b5dab;
+    border: 10px solid #694873;
 
     border-radius:0.5cm;
     padding: 2% 0% 2% 5%;
     margin: 5% 15% 5% 15%;
-    box-shadow: 10px 10px 0px #694873;
 
     gap: 15px;
 }
@@ -183,11 +182,14 @@ hr{
 
         display: flex;
         align-items: center;
+        text-decoration: none;
+        border: 10px solid #5b5dab;
         border-radius:0.5cm;
 
         padding: 2% 0% 2% 5%;
-
+        box-shadow: 10px 10px 0px #694873;
         margin: 8%;
         gap: 15px;
+        
     }
 }
