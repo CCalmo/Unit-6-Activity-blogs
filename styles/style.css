@@ -23,16 +23,13 @@
 }
 
 body{
+    margin: 0px;
     background-color: #ccebe4;
 }
 
 header{
     background-color: #538083;
     border-bottom: 8px solid #45979d;
-}
-
-footer{
-     border-top: 3px solid #5b7907;
 }
 
 hr{
@@ -78,7 +75,7 @@ hr{
 .homepageReturn{
     padding: 5%;
     text-align: left;
-    color:#10ec4e;
+    color:#10ec90;
 
     text-decoration: none;
 }
@@ -144,28 +141,6 @@ hr{
 
 .hyperlink{
     color:#694873;
-}
-
-.githubFooter{
-    color:#a901f1;
-    display: flex;
-    align-items: center;
-
-    margin-left: 80%;
-    margin-bottom: 25px;
-
-    gap: 5px;
-}
-
-.githubLink{
-    font-family: Plex-Serif, Helvetica;
-    font-weight: 600;
-    text-align: right;
-}
-
-.githubIcon{
-    width: 50px;
-    border-radius: 15%;
 }
 
 @media (max-width: 768px) {
