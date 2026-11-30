@@ -37,15 +37,18 @@ footer{
 }
 
 hr{
-    margin-left: 20%;
-    margin-right: 20%;
+    margin-left: 25%;
+    margin-right: 25%;
 }
 
 .title{
     color:#4f5052;
+    text-align: center;
 
     font-family: Plex-Serif, helvetica;
     font-weight: 500;
+
+
     margin: auto;
     padding-top: 20px;
     padding-bottom: 20px;
@@ -60,6 +63,25 @@ hr{
 
     margin-top: 10px;
     margin-bottom: 10px;
+}
+
+.blog .title{
+    padding-left: 25%;
+    padding-right: 25%;
+}
+
+.blog .subtitle{
+
+    padding-left: 25%;
+    padding-right: 25%;
+}
+
+.homepageReturn{
+    padding: 5%;
+    text-align: left;
+    color:#10ec4e;
+
+    text-decoration: none;
 }
 
 .text{
@@ -197,7 +219,7 @@ hr{
         color:#525252;
 
         font-family: Plex-Serif, helvetica;
-        font-weight: 300;
+        font-weight: 400;
         font-size: 0.8em;
 
         margin-top: 10px;
